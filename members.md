@@ -2,5 +2,5 @@
 - Tahir Yamina
 - Daoudi Assia
 - Boukhelf Hafsa
-- Ait Bahman Yassmin 
-  Yahia Alaa
+- Ait Bahman Yassmin
+- Yahia Alaa
